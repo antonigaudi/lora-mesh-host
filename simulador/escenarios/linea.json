@@ -1,0 +1,9 @@
+{
+  "descripcion": "Tres nodos en línea a 4 km: A y C no se oyen, B tiene que retransmitir.",
+  "modelo": {"exponente": 3.3, "sombra_db": 0},
+  "nodos": [
+    {"nombre": "a", "x": 0, "y": 0},
+    {"nombre": "b", "x": 4000, "y": 0},
+    {"nombre": "c", "x": 8000, "y": 0}
+  ]
+}

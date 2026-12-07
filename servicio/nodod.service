@@ -1,0 +1,11 @@
+# Servicio de usuario: install -Dm755 build/nodod ~/.local/bin/nodod && cp servicio/nodod.service ~/.config/systemd/user/ && systemctl --user enable --now nodod
+[Unit]
+Description=Nodo LoRa (módem + host compatible con Meshtastic)
+
+[Service]
+ExecStart=%h/.local/bin/nodod -d /dev/ttyUSB0 -n "Nodo base" -c BASE
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

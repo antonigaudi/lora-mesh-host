@@ -1,0 +1,9 @@
+{
+  "name": "nodo-comun",
+  "version": "0.1.0",
+  "description": "Protocolo módem <-> host del nodo LoRa (tramas COBS + CRC16). Compartido por el firmware y el núcleo.",
+  "license": "GPL-3.0-or-later",
+  "frameworks": "*",
+  "platforms": "*",
+  "build": { "srcDir": "src", "includeDir": "src" }
+}

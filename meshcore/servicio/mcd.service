@@ -1,0 +1,12 @@
+# Servicio de usuario: install -Dm755 meshcore/build/mcd ~/.local/bin/mcd && cp meshcore/servicio/mcd.service ~/.config/systemd/user/ && systemctl --user enable --now mcd
+# Necesita su propia placa: si nodod (Meshtastic) también corre en este equipo, cada uno con su /dev/tty.
+[Unit]
+Description=Nodo LoRa compatible con MeshCore (mcd)
+
+[Service]
+ExecStart=%h/.local/bin/mcd -d /dev/ttyUSB1 -n "Nodo base" -D on
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

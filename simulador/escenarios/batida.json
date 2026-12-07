@@ -1,0 +1,20 @@
+{
+  "descripcion": "Batida: base en el pueblo, repetidor en el cerro, 6 puestos repartidos por el monte. El cerro tapa a la base de los puestos del norte.",
+  "modelo": {"exponente": 3.4, "sombra_db": 4, "captura_db": 6},
+  "nodos": [
+    {"nombre": "base", "x": 0, "y": 0, "nombre_largo": "Base pueblo", "corto": "BASE"},
+    {"nombre": "cerro", "x": 2500, "y": 2500, "rol": "router", "nombre_largo": "Repetidor cerro", "corto": "REP"},
+    {"nombre": "p1", "x": 1200, "y": 3800, "corto": "P1"},
+    {"nombre": "p2", "x": 2600, "y": 4600, "corto": "P2"},
+    {"nombre": "p3", "x": 4000, "y": 4300, "corto": "P3"},
+    {"nombre": "p4", "x": 4800, "y": 3000, "corto": "P4"},
+    {"nombre": "p5", "x": 4200, "y": 1200, "corto": "P5"},
+    {"nombre": "p6", "x": 3000, "y": 500, "corto": "P6"}
+  ],
+  "enlaces": [
+    {"a": "base", "b": "p1", "extra_db": 25},
+    {"a": "base", "b": "p2", "cortado": true},
+    {"a": "base", "b": "p3", "cortado": true},
+    {"a": "base", "b": "p4", "extra_db": 20}
+  ]
+}
